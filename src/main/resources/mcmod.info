@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "herocasino",
+    "name": "Hero Casino",
+    "description": "A slot machine for Fisk's Superheroes: gamble iron, gold and diamonds for Creetle Shells and Iridescent Gold.",
+    "version": "${version}",
+    "mcversion": "1.7.10",
+    "dependencies": ["fiskheroes"],
+    "authorList": [],
+    "useDependencyInformation": true
+  }
+]
